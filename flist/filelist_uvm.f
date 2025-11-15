@@ -1,8 +1,3 @@
--sv
-+incdir+$UVM_HOME/src
-+incdir+../src
-+incdir+../sim_uvm
-$UVM_HOME/src/uvm_pkg.sv
 ../sim_uvm/top_tb.sv
 ../src/async_fifo.v
 ../src/fifo_mem.v

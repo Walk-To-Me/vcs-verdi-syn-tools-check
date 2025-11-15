@@ -1,8 +1,6 @@
 
 sim: 
-	vcs +v2k -debug_all -full64 \
-	-P ${NOVAS_HOME}/share/PLI/VCS/LINUX64/verdi.tab \
-	   ${NOVAS_HOME}/share/PLI/VCS/LINUX64/pli.a \
+	vcs -sverilog -debug_access+all -full64 \
 	+incdir+../tb \
 	-f ../flist/filelist.f \
 	+notimingcheck \

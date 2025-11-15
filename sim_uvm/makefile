@@ -4,10 +4,9 @@ case0: simv
 case1: simv
 	./simv +UVM_TESTNAME=asyncf_case1 -l case1_run.log 
 simv: 
-	vcs +v2k -debug_all -full64 \
-	-P ${NOVAS_HOME}/share/PLI/VCS/LINUX64/verdi.tab \
-	   ${NOVAS_HOME}/share/PLI/VCS/LINUX64/pli.a \
-    +vpi -sverilog ${UVM_HOME}/src/dpi/uvm_dpi.cc -CFLAGS -DVCS -timescale=1ns/1ps \
+	vcs -sverilog -kdb -debug_access+all -full64 \
+	-ntb_opts uvm-1.1 \
+	-timescale=1ns/1ns \
 	+incdir+../tb \
 	-f ../flist/filelist_uvm.f \
 	+notimingcheck \
